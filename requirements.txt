@@ -1,0 +1,6 @@
+beautifulsoup4
+requests
+Flask
+lxml
+pandas
+python-dotenv
